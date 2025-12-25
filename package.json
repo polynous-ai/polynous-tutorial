@@ -1,0 +1,24 @@
+{
+  "name": "polynous_dev",
+  "version": "1.0.0",
+  "description": "claude code を利用する node ベースの開発環境の雛形",
+  "main": "index.js",
+  "scripts": {
+    "test:secrets": "node scripts/test-github-secrets.js",
+    "test:secrets:mock": "node scripts/test-github-secrets.js --mock",
+    "update:secrets": "node scripts/update-github-secrets.js",
+    "check:auth": "node scripts/check-claude-auth.js",
+    "check:auth:json": "node scripts/check-claude-auth.js --json"
+  },
+  "keywords": [
+    "claude",
+    "development",
+    "github",
+    "secrets"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

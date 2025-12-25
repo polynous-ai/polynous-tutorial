@@ -1,0 +1,42 @@
+project:
+  name: my-app
+  root_directory: /workspace/my-app
+
+  package_manager: pnpm
+
+  framework: Next.js (App Router)
+
+  language: TypeScript
+
+  bundler:
+    development: turbopack
+    production: default
+
+  styling:
+    - Tailwind CSS
+    - shadcn/ui
+
+  state_management: Zustand
+
+  form_management: React Hook Form
+
+  backend:
+    service: Supabase
+    database: Postgres
+    authentication: Google OAuth2
+
+  orm: Prisma
+
+  testing:
+    unit: Vitest
+    e2e: Playwright
+
+  ui_development: Storybook
+
+  icons: lucide-react
+
+  validation: zod
+
+  code_quality:
+    - ESLint
+    - Prettier

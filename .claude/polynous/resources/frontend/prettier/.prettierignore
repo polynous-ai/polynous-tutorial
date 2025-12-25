@@ -1,0 +1,39 @@
+# Node.js依存モジュール
+node_modules/
+
+# ビルド成果物
+dist/
+build/
+out/
+
+# テストカバレッジ結果
+coverage/
+
+# 環境設定ファイル
+.env
+.env.local
+.env.*.local
+
+# ログファイル
+*.log
+
+# OS／エディタ固有ファイル
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 静的アセット（必要に応じて）
+public/**/*.svg
+public/**/*.png
+public/**/*.jpg
+
+# 一時ファイル
+tmp/
+temp/
+*.tmp
+
+# その他プロジェクト固有の除外
+# 例: モックデータや自動生成ファイル
+mock/
+generated/

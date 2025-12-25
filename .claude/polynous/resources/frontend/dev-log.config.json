@@ -1,0 +1,8 @@
+{
+  "logDir": "/tmp/polynous/logs",
+  "logFileFormat": "nextjs-YYYY-MM-DD-HH-mm-ss.log",
+  "logFilePattern": "nextjs-*.log",
+  "maxLogFiles": 10,
+  "description": "Next.js開発サーバーのログ設定",
+  "note": "YYYY-MM-DD-HH-mm-ss はサーバーの起動した時刻のタイムスタンプ"
+}

@@ -1,0 +1,10 @@
+# pnpm-workspace.yaml
+onlyBuiltDependencies:
+  - "@tailwindcss/oxide"
+  - "sharp"
+  - "unrs-resolver"
+  - "@prisma/client"
+  - "@prisma/engines"
+  - "esbuild"
+  - "prisma"
+  - "core-js-pure"

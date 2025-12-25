@@ -1,0 +1,22 @@
+This product includes software developed by other parties.
+The following components are licensed under the terms described in the individual license files.
+
+===========================================================================
+■ Component: ai-dev-tasks
+- URL: https://github.com/snarktank/ai-dev-tasks
+- License: Apache License, Version 2.0
+- Copyright: Copyright 2024 SNARKTANK
+
+The full license text for this component is available in the
+'LICENSES/ai-dev-tasks_LICENSE.txt' file.
+===========================================================================
+
+===========================================================================
+■ Component: orchestrator (from typescript-mcp)
+- URL: https://github.com/mizchi/typescript-mcp
+- License: MIT License
+- Copyright: Copyright (c) 2024 mizchi
+
+The full license text for this component is available in the
+'LICENSES/typescript-mcp_LICENSE.txt' file.
+===========================================================================
